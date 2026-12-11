@@ -1,0 +1,21 @@
+{
+  "name": "devsecops-app",
+  "version": "1.0.0",
+  "description": "Kleine Node.js-app met PostgreSQL voor de DevSecOps-opdracht (Cloudsystemen)",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  }
+}
