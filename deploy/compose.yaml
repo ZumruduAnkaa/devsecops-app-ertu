@@ -58,7 +58,7 @@ services:
       - frontend
 
   alloy:
-    image: grafana/alloy:latest
+    image: grafana/alloy:v1.23.0
     restart: unless-stopped
     hostname: devsecops-vps
     environment:
